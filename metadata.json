@@ -1,0 +1,6 @@
+{
+  "name": "OmniStream - Universal Music Hub",
+  "description": "Universal music streaming aggregator uniting Spotify, Deezer, iTunes, Audiomack with Google OAuth SSO authentication, offline playback storage, voice search, and Loosely acoustic technology.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
